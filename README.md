@@ -3,6 +3,8 @@
 Find hidden cameras around you: in an Airbnb, a hotel room, a changing room.
 One Python file, no dependencies. Windows, macOS and Linux.
 
+![camwho scanning a network, then hunting a camera by signal strength (demo network)](demo.gif)
+
 ```
 camwho            # scan the Wi-Fi you're on for devices that act like cameras
 camwho hunt       # walk around: a live warmer/colder meter for camera-like Wi-Fi signals
